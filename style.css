@@ -1,0 +1,232 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background-image: url(img/front.jpg);
+    background-size: cover;
+    height: 100vh;
+}
+
+nav {
+    background-color: #728c5a;
+    font-size: 20px;
+    padding: 15px 30px;
+    text-align: center;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #b4c735;
+}
+
+#hero {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    text-align: center;
+    padding-bottom: 60px;
+}
+
+.content {
+    max-width: 600px;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 75px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    color: black;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    color: black;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 0px;
+    background-color:  #728c5a;
+    color: black;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.btn:hover{
+    background-color: white;
+}
+
+#travel {
+    color: #333;
+    text-align: center;
+}
+
+#travel h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: #513c3c;
+    font-weight: bold;
+}
+
+.goal-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.goal-item {
+    background-color: transparent;
+    text-align: center;
+    max-width: 365px;
+}
+
+.goal-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.goal-item img:hover {
+    transform: scale(1.05);
+}
+
+.goal-item h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #81b352;
+    margin-top: 10px;
+}
+
+.goal-item p {
+    font-size: 16px;
+    color: white;
+    margin-top: 10px;
+}
+
+.goal-item a, .goal-item button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: 1px solid #333;
+    color: #333;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    background: transparent;
+}
+
+.goal-item a:hover, .goal-item button:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+#books {
+    padding: 50px 8%;
+    text-align: center;
+    color: #111;
+}
+
+#books h1 {
+    font-size: 32px;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    border-bottom: 3px solid #2a2925;
+    display: inline-block;
+    padding-bottom: 10px;
+    color: #513c3c;
+    font-weight: bold;
+}
+
+.book-list {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.book-item {
+    background-color: transparent;
+    text-align: center;
+    max-width: 365px;
+}
+
+.book-item img {
+    width: 70%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.book-item img:hover {
+    transform: scale(1.05);
+}
+
+.book-item h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #aab733;
+    margin-top: 10px;
+    display: inline-block;
+    padding: 8px 15px;
+    border: 2px solid rgba(225, 255, 255, 0.3);
+}
+
+.book-item p {
+    font-size: 16px;
+    color: white;
+    margin-top: 10px;
+    text-align: justify;
+}
+
+footer {
+    background-color: #728c5a;
+    color: black;
+    padding: 0px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    text-align: center;
+}
